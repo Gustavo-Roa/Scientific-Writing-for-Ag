@@ -1,0 +1,52 @@
+---
+title: "Soil Fertility: Scientific Writing for Agronomists"
+subtitle: "Course syllabus | An eight-week lab writing short course"
+---
+
+**Facilitator:** Gustavo A. Roa, Ph.D., Postdoctoral Research Associate, Department of Agronomy, Kansas State University\
+**Email:** [groa\@ksu.edu](mailto:groa@ksu.edu)\
+**Meetings:** Once a week for eight weeks, in person. Day, time, and location will be announced.\
+**Course format:** Informal lab short course with weekly assignments and no grades.
+
+## Introduction
+
+Bring one agronomic study that you want to turn into a paper. We will start with the research question, check the analysis, and choose the figures and tables that best answer that question. With those findings in hand, you will draft your manuscript section by section. Our weekly meetings will use projects from the lab, so the work you do between meetings becomes part of your own paper.
+
+## Course goal
+
+By the end of eight weeks, you should have a substantially developed manuscript draft for your target journal. You will also practice reviewing a lab mate’s paper and deciding how to use feedback on your own.
+
+## Manuscript template
+
+Download the lab’s Word template before the first meeting and save a copy under your study name. Use its prompts to draft each section, adapt the headings to your target journal, and remove the prompts as you write.
+
+[Download the research paper template (.docx)](materials/Paper_templete_GR.docx){.btn .btn-primary download="Paper_templete_GR.docx"}
+
+## Weekly schedule
+
+| Week and lesson | What we will do | Main output |
+|------------------------|------------------------|------------------------|
+| [1. Plan the study and paper](01-plan.qmd) | Define the research question and objectives, choose a target journal, and set up Zotero to organize the literature. | Study and paper plan |
+| [2. Analyze, visualize, and organize findings](02-analysis.qmd) | Check the data and analysis, review the estimates, and decide which figures and tables answer each objective. | Analysis outputs and organized findings |
+| [3. Write Materials and Methods](03-methods.qmd) | Describe the design, measurements, data preparation, and statistical analysis. | Draft Materials and Methods |
+| [4. Write Results and Discussion](04-results-discussion.qmd) | Present the findings and interpret them in light of the research question and previous studies. | Draft Results and Discussion |
+| [5. Write Conclusions and Introduction](05-conclusions-introduction.qmd) | State the main takeaway, then explain the problem, knowledge gap, and study objectives. | Draft Conclusions and Introduction |
+| [6. Write the title, abstract, and key messages](06-title-abstract.qmd) | Summarize the paper, check the main findings against the Results, and assemble the draft for peer review. | Title, abstract, key messages, and full draft |
+| [7. Peer review](07-peer-review.qmd) | Exchange manuscripts and give specific feedback on clarity, evidence, organization, and interpretation. | Review comments and revision plan |
+| [8. Revise and prepare the submission](08-revision.qmd) | Use feedback to revise the paper and check references, figures, and submission materials against journal requirements. | Revised manuscript and submission checklist |
+
+The schedule follows the order in which we develop the paper. In Week 4, write Results and Discussion as separate sections or as a combined section, according to your target journal.
+
+## Weekly work and participation
+
+Plan to participate for all eight weeks and set aside time between meetings for substantial analysis, writing, and revision. Bring the week’s output to the next meeting. Share your full draft at the end of Week 6 so your reviewer has Week 7 to read it and you have Week 8 to act on the feedback.
+
+## Tools and materials
+
+We will use **Microsoft Word** to draft, review, and revise manuscripts. **R** is recommended for analysis and visualization, and **Zotero** for organizing references and citations. We may occasionally use AI tools for brainstorming, editing, or coding. You are responsible for checking the accuracy of the text, code, citations, and interpretations you use.
+
+## Recommended books
+
+Belcher, W. L. (2019). *Writing your journal article in twelve weeks: A guide to academic publishing success* (2nd ed.). University of Chicago Press.
+
+Schimel, J. (2012). *Writing science: How to write papers that get cited and proposals that get funded*. Oxford University Press.

@@ -1,0 +1,56 @@
+---
+title: "Week 6. Write the title, abstract, and key messages"
+---
+
+Read the assembled manuscript and choose the finding that best answers the main objective. Use that finding to draft the title, abstract, and core ideas. Check the target journal’s word and character limits.
+
+## Title
+
+Use the template “[Main finding or relationship] in [system] under [key condition].” Draft two versions, one naming the relationship and one naming the comparison. Aim for 12 words or fewer, spell out abbreviations, and retain the variables readers would search for.
+
+## Abstract
+
+Draft these five elements in order, then join them in the format required by the journal.
+
+| Element | Fill in from your manuscript |
+|---|---|
+| Rationale | [Agronomic problem and reason for the study.] |
+| Objective | We evaluated [specific objective]. |
+| Methods | Across [sites or years], we compared [treatments] using [essential design or measurement]. |
+| Results | [Main quantitative finding, comparison, and units.] |
+| Conclusion | Under [conditions], these findings indicate [supported implication]. |
+
+Read the abstract on its own. Remove references and details that do not help readers understand the question or its answer. Verify the numbers against the Results.
+
+## Core ideas
+
+Write these last. Each bullet should communicate one finding and its implication. The lab template uses a limit of 115 characters per core idea. Follow the journal’s instructions when its requirements differ.
+
+## Write in your manuscript
+
+Use these prompts from Gustavo Roa’s *Research Paper Template* (2026). Replace the brackets with details from your study and adapt the wording to your journal.
+
+### Title patterns
+
+> [Main finding or relationship] in [system/context] under [key condition]  
+> “[Predictor] explains [response] across [system]”  
+> “[Factor] controls [process] under [conditions]”  
+
+### Abstract in five sentences
+
+> [Context/problem].  
+> This study evaluated [objective/hypothesis].  
+> We conducted [brief methods: design, sites, variables].  
+> Results showed [key quantitative findings].  
+> These findings indicate [interpretation and implication].  
+
+### Core ideas
+
+> Each bullet = one finding + implication  
+> Each core idea ≤ 115 characters  
+
+## Assignment
+
+Finish the title, abstract, and core ideas in Word. Assemble the full manuscript in journal order with references, figures, tables, and captions. Send the complete draft to your assigned lab reviewer at the end of Week 6 so they have Week 7 to read it.
+
+*Course material adapted from Gustavo Roa’s Research Paper Template (2026).*

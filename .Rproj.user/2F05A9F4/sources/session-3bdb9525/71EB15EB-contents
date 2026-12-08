@@ -1,0 +1,37 @@
+project:
+  type: website
+  resources:
+    - materials/Paper_templete_GR.docx
+
+website:
+  title: "Scientific Writing for Agronomists"
+  page-navigation: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About
+  sidebar:
+    style: docked
+    contents:
+      - href: index.qmd
+        text: Course syllabus
+      - section: "Weekly lessons"
+        contents:
+          - 01-plan.qmd
+          - 02-analysis.qmd
+          - 03-methods.qmd
+          - 04-results-discussion.qmd
+          - 05-conclusions-introduction.qmd
+          - 06-title-abstract.qmd
+          - 07-peer-review.qmd
+          - 08-revision.qmd
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+    toc: true

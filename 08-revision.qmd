@@ -1,0 +1,26 @@
+---
+title: "Week 8. Revise and prepare the submission"
+---
+
+Start with the Week 7 revision plan. Resolve questions about design, evidence, and interpretation before editing individual sentences. If a revision changes an estimate, update every place it appears, including the abstract, captions, and core ideas.
+
+## Revise in three passes
+
+1. **Argument and evidence.** Read the objective and conclusion together. Trace the answer through the Results and check that the Methods explain how the estimate was obtained.
+2. **Paragraphs and sentences.** Give each paragraph one purpose and state its main point early. Replace vague phrases such as “had an effect on” with a precise verb and a supported estimate. Check that each sentence leads naturally to the next.
+3. **Submission details.** Use the target journal’s author instructions to complete the checks below.
+
+## Submission checklist
+
+- [ ] Confirm that the title, abstract, and core ideas meet journal limits.
+- [ ] Check figure numbers, captions, axes, units, and table notes. Read each display on its own.
+- [ ] Verify citations against their sources and format the bibliography in the journal’s style.
+- [ ] State where readers can access the data and analysis code, or describe the actual access conditions. Include code instructions when available.
+- [ ] Check acknowledgments, funding details, and contributions with collaborators.
+- [ ] Prepare any required supplementary files and cover letter. Obtain coauthor review before submission.
+
+## Assignment
+
+Deliver the revised Word manuscript, its figures and tables, and the completed checklist. Record how you addressed the major peer comments. List any remaining item, who will handle it, and when it should be completed.
+
+*Course material adapted from Gustavo Roa’s Research Paper Template (2026).*

@@ -1,0 +1,32 @@
+{
+  "index.qmd": {
+    "index.html": "5a2005af"
+  },
+  "01-plan.qmd": {
+    "01-plan.html": "4a8b037b"
+  },
+  "02-analysis.qmd": {
+    "02-analysis.html": "8bcac8c8"
+  },
+  "03-methods.qmd": {
+    "03-methods.html": "388d5f4c"
+  },
+  "04-results-discussion.qmd": {
+    "04-results-discussion.html": "88e135d7"
+  },
+  "05-conclusions-introduction.qmd": {
+    "05-conclusions-introduction.html": "97d082a0"
+  },
+  "06-title-abstract.qmd": {
+    "06-title-abstract.html": "9edcd3d3"
+  },
+  "07-peer-review.qmd": {
+    "07-peer-review.html": "b4cf3230"
+  },
+  "08-revision.qmd": {
+    "08-revision.html": "992ee433"
+  },
+  "about.qmd": {
+    "about.html": "91220361"
+  }
+}

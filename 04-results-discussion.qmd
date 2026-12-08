@@ -1,0 +1,60 @@
+---
+title: "Week 4. Write Results and Discussion"
+---
+
+Arrange your Week 2 displays in the order that answers your objectives. Possible groups in a soil fertility paper include baseline soil conditions, treatment effects on yield, and relationships between soil tests and crop response. Use the groups that fit your study.
+
+## If the journal uses separate sections
+
+**Results.** Give each paragraph one finding. State the comparison, quantify it, and point to the display. Select numbers that establish the pattern. Readers can consult the table for the remaining values.
+
+> Across [sites or conditions], [response] differed by [estimate and units] between [treatments] ([interval or other relevant statistic]; Fig. [number]).
+
+**Discussion.** Open with the answer to the research question. Explain a plausible mechanism, compare your finding with published work, and consider whether differences in soil conditions, measurements, or study design explain any disagreement. Distinguish mechanisms you measured from those you propose. Close with the agronomic or scientific implication and a limitation that affects its use.
+
+## If the journal combines the sections
+
+Build one subsection per question. Use the following prompts to develop each subsection into prose.
+
+1. What did you find? Give the estimate and cite the display.
+2. What does the result mean under the conditions you studied?
+3. How does it compare with previous work? Cite the source and explain a relevant agreement or difference.
+4. What could a researcher or agronomist do with this information? What limits that interpretation?
+
+## Write in your manuscript
+
+Use these prompts from Gustavo Roa’s *Research Paper Template* (2026). Replace the brackets with details from your study and adapt the wording to your journal.
+
+### Results paragraph
+
+> [Statement of result]  
+> [Supporting numbers/statistics]  
+> [Reference to figure/table]  
+> 
+> Illustrative example from the template (replace all example statistics with your own estimates): Soil test P significantly affected soybean yield (P < 0.01).  
+> Yield increased from X to Y Mg ha⁻¹ across STP levels (Fig. 1).  
+
+### Discussion prompts
+
+> [Restate key result]  
+> [Explain mechanism or reasoning]  
+> [Agree/disagree with previous studies]  
+> [Explain differences]  
+> [Practical implications for agronomy/management]  
+> [Theoretical implications]  
+> [Constraints of study]  
+> [What remains uncertain]  
+
+### Combined Results and Discussion paragraph
+
+> [Statement of result]  
+> [Supporting numbers/statistics and figure/table reference]  
+> [Interpretation: what does this result mean?]  
+> [Context: agreement or contrast with literature OR explanation]  
+> [Implication: agronomic or scientific relevance]  
+
+## Assignment
+
+Draft the full section or sections in Word. Check every number against the Week 2 outputs. Underline one practical implication and identify the specific result that supports it.
+
+*Course material adapted from Gustavo Roa’s Research Paper Template (2026).*

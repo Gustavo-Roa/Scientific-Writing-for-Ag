@@ -1,0 +1,26 @@
+---
+title: "Week 2. Analyze, visualize, and organize findings"
+---
+
+Start with the objectives from Week 1. For each objective, identify the response, the comparison of interest, and the unit that received the treatment. Use these decisions to guide the analysis and select the figures and tables your paper needs.
+
+## Prepare and analyze the data
+
+1. Keep the original data and work from a copy. Check plot identifiers, units, missing values, and treatment labels against the protocol.
+2. Document exclusions and derived variables. If you calculate relative yield, specify which value serves as the denominator and which observations share it.
+3. Fit an analysis that reflects the design. For a blocked trial across sites, record how blocks were identified within each site and how site and treatment entered the model. Check the model assumptions relevant to your analysis.
+4. Save the estimates, comparisons, and measures of uncertainty you will report. R is recommended. Keep the code with the outputs so a lab mate can recreate them.
+
+## Choose what the reader needs to see
+
+Use a figure to show a pattern, such as yield response across soil test phosphorus levels. Use a table when readers need exact values. Include units, identify treatments, and explain error bars in the caption. Give each display a purpose before adding it to the manuscript.
+
+| Study objective | Comparison or estimate | Finding in one sentence | Figure or table |
+|---|---|---|---|
+| [Objective] | [What you estimated] | [Direction, magnitude, uncertainty] | [Number and working caption] |
+
+## Assignment
+
+Complete one row per objective. Bring your analysis code, labeled displays, and the estimates behind each finding. Flag any unresolved analysis decision before writing the corresponding result.
+
+*Course material adapted from Gustavo Roa’s Research Paper Template (2026).*

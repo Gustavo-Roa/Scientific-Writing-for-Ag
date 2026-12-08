@@ -1,0 +1,529 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Soil Fertility: Scientific Writing for Agronomists",
+    "section": "",
+    "text": "Facilitator: Gustavo A. Roa, Ph.D., Postdoctoral Research Associate, Department of Agronomy, Kansas State University\nEmail: groa@ksu.edu\nMeetings: Once a week for eight weeks, in person. Day, time, and location will be announced.\nCourse format: Informal lab short course with weekly assignments and no grades.",
+    "crumbs": [
+      "Home",
+      "Course syllabus"
+    ]
+  },
+  {
+    "objectID": "index.html#introduction",
+    "href": "index.html#introduction",
+    "title": "Soil Fertility: Scientific Writing for Agronomists",
+    "section": "Introduction",
+    "text": "Introduction\nBring one agronomic study that you want to turn into a paper. We will start with the research question, check the analysis, and choose the figures and tables that best answer that question. With those findings in hand, you will draft your manuscript section by section. Our weekly meetings will use projects from the lab, so the work you do between meetings becomes part of your own paper.",
+    "crumbs": [
+      "Home",
+      "Course syllabus"
+    ]
+  },
+  {
+    "objectID": "index.html#course-goal",
+    "href": "index.html#course-goal",
+    "title": "Soil Fertility: Scientific Writing for Agronomists",
+    "section": "Course goal",
+    "text": "Course goal\nBy the end of eight weeks, you should have a substantially developed manuscript draft for your target journal. You will also practice reviewing a lab mate’s paper and deciding how to use feedback on your own.",
+    "crumbs": [
+      "Home",
+      "Course syllabus"
+    ]
+  },
+  {
+    "objectID": "index.html#manuscript-template",
+    "href": "index.html#manuscript-template",
+    "title": "Soil Fertility: Scientific Writing for Agronomists",
+    "section": "Manuscript template",
+    "text": "Manuscript template\nDownload the lab’s Word template before the first meeting and save a copy under your study name. Use its prompts to draft each section, adapt the headings to your target journal, and remove the prompts as you write.\nDownload the research paper template (.docx)",
+    "crumbs": [
+      "Home",
+      "Course syllabus"
+    ]
+  },
+  {
+    "objectID": "index.html#weekly-schedule",
+    "href": "index.html#weekly-schedule",
+    "title": "Soil Fertility: Scientific Writing for Agronomists",
+    "section": "Weekly schedule",
+    "text": "Weekly schedule\n\n\n\nWeek and lesson\nWhat we will do\nMain output\n\n\n\n\n1. Plan the study and paper\nDefine the research question and objectives, choose a target journal, and set up Zotero to organize the literature.\nStudy and paper plan\n\n\n2. Analyze, visualize, and organize findings\nCheck the data and analysis, review the estimates, and decide which figures and tables answer each objective.\nAnalysis outputs and organized findings\n\n\n3. Write Materials and Methods\nDescribe the design, measurements, data preparation, and statistical analysis.\nDraft Materials and Methods\n\n\n4. Write Results and Discussion\nPresent the findings and interpret them in light of the research question and previous studies.\nDraft Results and Discussion\n\n\n5. Write Conclusions and Introduction\nState the main takeaway, then explain the problem, knowledge gap, and study objectives.\nDraft Conclusions and Introduction\n\n\n6. Write the title, abstract, and key messages\nSummarize the paper, check the main findings against the Results, and assemble the draft for peer review.\nTitle, abstract, key messages, and full draft\n\n\n7. Peer review\nExchange manuscripts and give specific feedback on clarity, evidence, organization, and interpretation.\nReview comments and revision plan\n\n\n8. Revise and prepare the submission\nUse feedback to revise the paper and check references, figures, and submission materials against journal requirements.\nRevised manuscript and submission checklist\n\n\n\nThe schedule follows the order in which we develop the paper. In Week 4, write Results and Discussion as separate sections or as a combined section, according to your target journal.",
+    "crumbs": [
+      "Home",
+      "Course syllabus"
+    ]
+  },
+  {
+    "objectID": "index.html#weekly-work-and-participation",
+    "href": "index.html#weekly-work-and-participation",
+    "title": "Soil Fertility: Scientific Writing for Agronomists",
+    "section": "Weekly work and participation",
+    "text": "Weekly work and participation\nPlan to participate for all eight weeks and set aside time between meetings for substantial analysis, writing, and revision. Bring the week’s output to the next meeting. Share your full draft at the end of Week 6 so your reviewer has Week 7 to read it and you have Week 8 to act on the feedback.",
+    "crumbs": [
+      "Home",
+      "Course syllabus"
+    ]
+  },
+  {
+    "objectID": "index.html#tools-and-materials",
+    "href": "index.html#tools-and-materials",
+    "title": "Soil Fertility: Scientific Writing for Agronomists",
+    "section": "Tools and materials",
+    "text": "Tools and materials\nWe will use Microsoft Word to draft, review, and revise manuscripts. R is recommended for analysis and visualization, and Zotero for organizing references and citations. We may occasionally use AI tools for brainstorming, editing, or coding. You are responsible for checking the accuracy of the text, code, citations, and interpretations you use.",
+    "crumbs": [
+      "Home",
+      "Course syllabus"
+    ]
+  },
+  {
+    "objectID": "index.html#recommended-books",
+    "href": "index.html#recommended-books",
+    "title": "Soil Fertility: Scientific Writing for Agronomists",
+    "section": "Recommended books",
+    "text": "Recommended books\nBelcher, W. L. (2019). Writing your journal article in twelve weeks: A guide to academic publishing success (2nd ed.). University of Chicago Press.\nSchimel, J. (2012). Writing science: How to write papers that get cited and proposals that get funded. Oxford University Press.",
+    "crumbs": [
+      "Home",
+      "Course syllabus"
+    ]
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "07-peer-review.html",
+    "href": "07-peer-review.html",
+    "title": "Week 7. Peer review",
+    "section": "",
+    "text": "This week is reserved for reading a lab mate’s complete draft. First read the title, objective, figures, and conclusions. Write down what you think the paper asks and what it finds. Then read the full manuscript and check whether your understanding changes.",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 7. Peer review"
+    ]
+  },
+  {
+    "objectID": "07-peer-review.html#review-the-manuscript",
+    "href": "07-peer-review.html#review-the-manuscript",
+    "title": "Week 7. Peer review",
+    "section": "Review the manuscript",
+    "text": "Review the manuscript\n\n\n\n\n\n\n\nLook at\nAsk\n\n\n\n\nArgument\nDoes the Introduction establish the gap? Which sentence states the objective?\n\n\nMethods\nCan you identify the experimental unit, replication, measurements, and analysis?\n\n\nEvidence\nCan you trace each main claim to an estimate, figure, or table? Are the units and comparisons clear?\n\n\nInterpretation\nDo the authors distinguish observations from possible explanations? Where should they narrow a recommendation?\n\n\nStructure and style\nDoes each paragraph develop one idea? Is there a sentence or figure that makes the argument especially clear?",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 7. Peer review"
+    ]
+  },
+  {
+    "objectID": "07-peer-review.html#write-feedback-the-author-can-act-on",
+    "href": "07-peer-review.html#write-feedback-the-author-can-act-on",
+    "title": "Week 7. Peer review",
+    "section": "Write feedback the author can act on",
+    "text": "Write feedback the author can act on\nIdentify a location, describe what you understood, and suggest a specific change. For example, “In Methods, paragraph 2, I can identify four soil cores per plot, but I cannot tell how many plots received each treatment. Please report the number of replicate plots.”",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 7. Peer review"
+    ]
+  },
+  {
+    "objectID": "07-peer-review.html#assignment",
+    "href": "07-peer-review.html#assignment",
+    "title": "Week 7. Peer review",
+    "section": "Assignment",
+    "text": "Assignment\nReturn the Word draft with comments and a short review naming the paper’s main strength and the two or three revisions that matter most. Discuss the review with the author. For your own paper, turn the feedback you receive into a revision plan with a location, action, and priority for each major comment.\nCourse material adapted from Gustavo Roa’s Research Paper Template (2026).",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 7. Peer review"
+    ]
+  },
+  {
+    "objectID": "05-conclusions-introduction.html",
+    "href": "05-conclusions-introduction.html",
+    "title": "Week 5. Write Conclusions and Introduction",
+    "section": "",
+    "text": "Start with the answer your data support. Then write the Introduction that a reader needs to understand why you asked the question. Keep the original study objective and any original hypothesis visible as you draft.",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 5. Write Conclusions and Introduction"
+    ]
+  },
+  {
+    "objectID": "05-conclusions-introduction.html#write-the-conclusions",
+    "href": "05-conclusions-introduction.html#write-the-conclusions",
+    "title": "Week 5. Write Conclusions and Introduction",
+    "section": "Write the Conclusions",
+    "text": "Write the Conclusions\nUse the lab template’s three prompts. Keep the recommendation only when your design and findings support it.\n\nUnder [conditions], [main finding that answers the objective]. This finding matters for [decision or scientific question] because [implication]. Where applicable, [recommendation and its scope].",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 5. Write Conclusions and Introduction"
+    ]
+  },
+  {
+    "objectID": "05-conclusions-introduction.html#build-the-introduction-in-four-paragraphs",
+    "href": "05-conclusions-introduction.html#build-the-introduction-in-four-paragraphs",
+    "title": "Week 5. Write Conclusions and Introduction",
+    "section": "Build the Introduction in four paragraphs",
+    "text": "Build the Introduction in four paragraphs\n\n\n\n\n\n\n\n\nParagraph\nQuestion to answer\nPrompt\n\n\n\n\n1. Context\nWhat agronomic problem matters, and to whom?\nIntroduce [problem] and its consequence for [yield, economics, or environment].\n\n\n2. Current knowledge\nWhat do studies collectively show?\nSummarize [established pattern] and identify [conditions where findings differ]. Cite the studies supporting the synthesis.\n\n\n3. Gap\nWhich uncertainty does this study address?\nExplain what remains unclear about [relationship or comparison] and why resolving it matters.\n\n\n4. Objective\nWhat did you set out to determine?\nThis study aimed to [objective]. If applicable, we hypothesized [original expectation and reasoning].\n\n\n\nFor a soil test calibration paper, a useful gap might concern whether a relationship developed in one soil group holds in another. Use that gap only if prior work establishes the uncertainty and your study includes the comparison.",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 5. Write Conclusions and Introduction"
+    ]
+  },
+  {
+    "objectID": "05-conclusions-introduction.html#write-in-your-manuscript",
+    "href": "05-conclusions-introduction.html#write-in-your-manuscript",
+    "title": "Week 5. Write Conclusions and Introduction",
+    "section": "Write in your manuscript",
+    "text": "Write in your manuscript\nUse these prompts from Gustavo Roa’s Research Paper Template (2026). Replace the brackets with details from your study and adapt the wording to your journal.\n\nConclusions\n\n[Main finding]\n[Key implication]\n[Optional recommendation]\n\n\n\nIntroduction, one paragraph per step\n\n[Big picture problem in agronomy/soil science].\n[Why it matters].\n[Summary of key literature].\n[Current understanding].\n[What is unknown, inconsistent, or unclear].\n[Why that gap matters].\nThis study aimed to [objective].\nWe hypothesized that [testable hypothesis].",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 5. Write Conclusions and Introduction"
+    ]
+  },
+  {
+    "objectID": "05-conclusions-introduction.html#assignment",
+    "href": "05-conclusions-introduction.html#assignment",
+    "title": "Week 5. Write Conclusions and Introduction",
+    "section": "Assignment",
+    "text": "Assignment\nWrite both sections in Word. Read the last paragraph of the Introduction beside the Conclusions. Mark the sentence that answers each objective. Revisit any conclusion that extends beyond the sites, treatments, or measurements in your study.\nCourse material adapted from Gustavo Roa’s Research Paper Template (2026).",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 5. Write Conclusions and Introduction"
+    ]
+  },
+  {
+    "objectID": "03-methods.html",
+    "href": "03-methods.html",
+    "title": "Week 3. Write Materials and Methods",
+    "section": "",
+    "text": "Use the protocol, field notes, and final analysis code to describe what you actually did. Organize the section so another researcher can follow a sample from the field plot to the reported estimate.",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 3. Write Materials and Methods"
+    ]
+  },
+  {
+    "objectID": "03-methods.html#draft-the-five-parts",
+    "href": "03-methods.html#draft-the-five-parts",
+    "title": "Week 3. Write Materials and Methods",
+    "section": "Draft the five parts",
+    "text": "Draft the five parts\n\n\n\n\n\n\n\n\nPart\nDetails to recover\nSentence starter for your manuscript\n\n\n\n\nSite description\nLocation, years, soil series or classification, relevant rainfall and temperature\nThe trial was conducted at [sites] during [years] on [soils].\n\n\nExperimental design\nDesign, experimental unit, treatment definitions, replication, and site or year structure\nAt each site, [treatments] were assigned to [units] using [design] with [number] replicates.\n\n\nSoil and plant measurements\nSampling depth and timing, collection procedure, analytical method, units, and method citation\nSoil was sampled to [depth] at [time]. We measured [property] using [method] and expressed it in [units].\n\n\nDerived variables\nFormula, component measurements, and reference group\nWe calculated [variable] as [formula], using [definition] as the reference.\n\n\nStatistical analysis\nSoftware and version, response, fixed and random effects where applicable, fitting function and package, estimation and comparison methods\nWe analyzed [response] using [model] fitted with [function and package]. The model included [terms] to account for [design features].",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 3. Write Materials and Methods"
+    ]
+  },
+  {
+    "objectID": "03-methods.html#check-the-statistical-paragraph-against-your-code",
+    "href": "03-methods.html#check-the-statistical-paragraph-against-your-code",
+    "title": "Week 3. Write Materials and Methods",
+    "section": "Check the statistical paragraph against your code",
+    "text": "Check the statistical paragraph against your code\nIf you compared treatment means, name the comparison and describe how you estimated uncertainty. If you fitted a nonlinear response, identify its form, the fitting procedure, and how you obtained the reported optimum or threshold. Include the significance criterion if you used one.",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 3. Write Materials and Methods"
+    ]
+  },
+  {
+    "objectID": "03-methods.html#write-in-your-manuscript",
+    "href": "03-methods.html#write-in-your-manuscript",
+    "title": "Week 3. Write Materials and Methods",
+    "section": "Write in your manuscript",
+    "text": "Write in your manuscript\nUse these prompts from Gustavo Roa’s Research Paper Template (2026). Replace the brackets with details from your study and adapt the wording to your journal.\n\nSite, design, and measurements\n\nLocation: [region, coordinates if needed]\nSoil: [series, classification]\nClimate: [key variables]\nDesign: [RCBD, split-plot, etc.]\nFactors: [list treatments]\nReplications: [n]\nYears/sites: [describe structure]\nVariables measured: [e.g., yield, STP]\nMethods: [brief, cite standard methods]\nUnits: SI units\n\n\n\nStatistical analysis\n\nSoftware: [Software name and version]\nModel: [Model type, e.g., linear mixed-effects model]; response = [variable]; fixed effects = [list]; random effects = [list]\nFitting: Model fitted using [function] from the [package] package with [estimation method, e.g., REML]\nNonlinear models: [Model name, e.g., linear plateau (LP)] fitted using [function, e.g., nls] with [self-starting function, e.g., SSlinp] from the [package]\nInference: Significance at α = [0.05]; means estimated using [emmeans or equivalent]; comparisons performed using [method]",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 3. Write Materials and Methods"
+    ]
+  },
+  {
+    "objectID": "03-methods.html#assignment",
+    "href": "03-methods.html#assignment",
+    "title": "Week 3. Write Materials and Methods",
+    "section": "Assignment",
+    "text": "Assignment\nWrite the Methods section in Word using the applicable rows. Select one estimate from Week 2 and trace it back through the draft. Can a reader identify the plot or sample, the measurement, its units, and the analysis that produced that estimate? Fill in any missing step.\nCourse material adapted from Gustavo Roa’s Research Paper Template (2026).",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 3. Write Materials and Methods"
+    ]
+  },
+  {
+    "objectID": "01-plan.html",
+    "href": "01-plan.html",
+    "title": "Week 1. Plan the study and paper",
+    "section": "",
+    "text": "Choose one agronomic question you can answer with data available for this course. Bring the study protocol, field or lab notes, and a list of measurements. By the end of this week, another lab member should be able to tell what you studied, which comparison answers your question, and who would use the answer.\nDownload the Word manuscript template and save a working copy for your paper.",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 1. Plan the study and paper"
+    ]
+  },
+  {
+    "objectID": "01-plan.html#make-a-one-page-paper-plan",
+    "href": "01-plan.html#make-a-one-page-paper-plan",
+    "title": "Week 1. Plan the study and paper",
+    "section": "Make a one-page paper plan",
+    "text": "Make a one-page paper plan\n\n\n\n\n\n\n\nPrompt\nComplete for your study\n\n\n\n\nProblem\nWhat decision or scientific question motivated the work?\n\n\nObjective\nWe evaluated [response] across [treatments or conditions] in [system].\n\n\nHypothesis, if specified before analysis\nWe expected [direction or pattern] because [reason].\n\n\nDesign\nIdentify the experimental unit, treatments, replication, sites, and years.\n\n\nEvidence\nWhich measurement and comparison answer each objective?\n\n\nAudience\nWho needs this result? Which journal reaches those readers?\n\n\n\nFor example, an objective such as “evaluate phosphorus management” leaves several choices open. “Compare soybean grain yield under direct and residual phosphorus applications” identifies the crop, response, and comparison. Add the sites or conditions if they define the scope of your question.",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 1. Plan the study and paper"
+    ]
+  },
+  {
+    "objectID": "01-plan.html#assignment",
+    "href": "01-plan.html#assignment",
+    "title": "Week 1. Plan the study and paper",
+    "section": "Assignment",
+    "text": "Assignment\nComplete the plan in Word. Choose a target journal, save its author instructions, and note whether it uses separate or combined Results and Discussion. Create a Zotero collection for the paper and add a methods reference and a paper addressing a similar question. Bring your plan, dataset, and available analysis code to Week 2.\nCourse material adapted from Gustavo Roa’s Research Paper Template (2026).",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 1. Plan the study and paper"
+    ]
+  },
+  {
+    "objectID": "02-analysis.html",
+    "href": "02-analysis.html",
+    "title": "Week 2. Analyze, visualize, and organize findings",
+    "section": "",
+    "text": "Start with the objectives from Week 1. For each objective, identify the response, the comparison of interest, and the unit that received the treatment. Use these decisions to guide the analysis and select the figures and tables your paper needs.",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 2. Analyze, visualize, and organize findings"
+    ]
+  },
+  {
+    "objectID": "02-analysis.html#prepare-and-analyze-the-data",
+    "href": "02-analysis.html#prepare-and-analyze-the-data",
+    "title": "Week 2. Analyze, visualize, and organize findings",
+    "section": "Prepare and analyze the data",
+    "text": "Prepare and analyze the data\n\nKeep the original data and work from a copy. Check plot identifiers, units, missing values, and treatment labels against the protocol.\nDocument exclusions and derived variables. If you calculate relative yield, specify which value serves as the denominator and which observations share it.\nFit an analysis that reflects the design. For a blocked trial across sites, record how blocks were identified within each site and how site and treatment entered the model. Check the model assumptions relevant to your analysis.\nSave the estimates, comparisons, and measures of uncertainty you will report. R is recommended. Keep the code with the outputs so a lab mate can recreate them.",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 2. Analyze, visualize, and organize findings"
+    ]
+  },
+  {
+    "objectID": "02-analysis.html#choose-what-the-reader-needs-to-see",
+    "href": "02-analysis.html#choose-what-the-reader-needs-to-see",
+    "title": "Week 2. Analyze, visualize, and organize findings",
+    "section": "Choose what the reader needs to see",
+    "text": "Choose what the reader needs to see\nUse a figure to show a pattern, such as yield response across soil test phosphorus levels. Use a table when readers need exact values. Include units, identify treatments, and explain error bars in the caption. Give each display a purpose before adding it to the manuscript.\n\n\n\n\n\n\n\n\n\nStudy objective\nComparison or estimate\nFinding in one sentence\nFigure or table\n\n\n\n\n[Objective]\n[What you estimated]\n[Direction, magnitude, uncertainty]\n[Number and working caption]",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 2. Analyze, visualize, and organize findings"
+    ]
+  },
+  {
+    "objectID": "02-analysis.html#assignment",
+    "href": "02-analysis.html#assignment",
+    "title": "Week 2. Analyze, visualize, and organize findings",
+    "section": "Assignment",
+    "text": "Assignment\nComplete one row per objective. Bring your analysis code, labeled displays, and the estimates behind each finding. Flag any unresolved analysis decision before writing the corresponding result.\nCourse material adapted from Gustavo Roa’s Research Paper Template (2026).",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 2. Analyze, visualize, and organize findings"
+    ]
+  },
+  {
+    "objectID": "04-results-discussion.html",
+    "href": "04-results-discussion.html",
+    "title": "Week 4. Write Results and Discussion",
+    "section": "",
+    "text": "Arrange your Week 2 displays in the order that answers your objectives. Possible groups in a soil fertility paper include baseline soil conditions, treatment effects on yield, and relationships between soil tests and crop response. Use the groups that fit your study.",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 4. Write Results and Discussion"
+    ]
+  },
+  {
+    "objectID": "04-results-discussion.html#if-the-journal-uses-separate-sections",
+    "href": "04-results-discussion.html#if-the-journal-uses-separate-sections",
+    "title": "Week 4. Write Results and Discussion",
+    "section": "If the journal uses separate sections",
+    "text": "If the journal uses separate sections\nResults. Give each paragraph one finding. State the comparison, quantify it, and point to the display. Select numbers that establish the pattern. Readers can consult the table for the remaining values.\n\nAcross [sites or conditions], [response] differed by [estimate and units] between [treatments] ([interval or other relevant statistic]; Fig. [number]).\n\nDiscussion. Open with the answer to the research question. Explain a plausible mechanism, compare your finding with published work, and consider whether differences in soil conditions, measurements, or study design explain any disagreement. Distinguish mechanisms you measured from those you propose. Close with the agronomic or scientific implication and a limitation that affects its use.",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 4. Write Results and Discussion"
+    ]
+  },
+  {
+    "objectID": "04-results-discussion.html#if-the-journal-combines-the-sections",
+    "href": "04-results-discussion.html#if-the-journal-combines-the-sections",
+    "title": "Week 4. Write Results and Discussion",
+    "section": "If the journal combines the sections",
+    "text": "If the journal combines the sections\nBuild one subsection per question. Use the following prompts to develop each subsection into prose.\n\nWhat did you find? Give the estimate and cite the display.\nWhat does the result mean under the conditions you studied?\nHow does it compare with previous work? Cite the source and explain a relevant agreement or difference.\nWhat could a researcher or agronomist do with this information? What limits that interpretation?",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 4. Write Results and Discussion"
+    ]
+  },
+  {
+    "objectID": "04-results-discussion.html#write-in-your-manuscript",
+    "href": "04-results-discussion.html#write-in-your-manuscript",
+    "title": "Week 4. Write Results and Discussion",
+    "section": "Write in your manuscript",
+    "text": "Write in your manuscript\nUse these prompts from Gustavo Roa’s Research Paper Template (2026). Replace the brackets with details from your study and adapt the wording to your journal.\n\nResults paragraph\n\n[Statement of result]\n[Supporting numbers/statistics]\n[Reference to figure/table]\nIllustrative example from the template (replace all example statistics with your own estimates): Soil test P significantly affected soybean yield (P &lt; 0.01).\nYield increased from X to Y Mg ha⁻¹ across STP levels (Fig. 1).\n\n\n\nDiscussion prompts\n\n[Restate key result]\n[Explain mechanism or reasoning]\n[Agree/disagree with previous studies]\n[Explain differences]\n[Practical implications for agronomy/management]\n[Theoretical implications]\n[Constraints of study]\n[What remains uncertain]\n\n\n\nCombined Results and Discussion paragraph\n\n[Statement of result]\n[Supporting numbers/statistics and figure/table reference]\n[Interpretation: what does this result mean?]\n[Context: agreement or contrast with literature OR explanation]\n[Implication: agronomic or scientific relevance]",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 4. Write Results and Discussion"
+    ]
+  },
+  {
+    "objectID": "04-results-discussion.html#assignment",
+    "href": "04-results-discussion.html#assignment",
+    "title": "Week 4. Write Results and Discussion",
+    "section": "Assignment",
+    "text": "Assignment\nDraft the full section or sections in Word. Check every number against the Week 2 outputs. Underline one practical implication and identify the specific result that supports it.\nCourse material adapted from Gustavo Roa’s Research Paper Template (2026).",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 4. Write Results and Discussion"
+    ]
+  },
+  {
+    "objectID": "06-title-abstract.html",
+    "href": "06-title-abstract.html",
+    "title": "Week 6. Write the title, abstract, and key messages",
+    "section": "",
+    "text": "Read the assembled manuscript and choose the finding that best answers the main objective. Use that finding to draft the title, abstract, and core ideas. Check the target journal’s word and character limits.",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 6. Write the title, abstract, and key messages"
+    ]
+  },
+  {
+    "objectID": "06-title-abstract.html#title",
+    "href": "06-title-abstract.html#title",
+    "title": "Week 6. Write the title, abstract, and key messages",
+    "section": "Title",
+    "text": "Title\nUse the template “[Main finding or relationship] in [system] under [key condition].” Draft two versions, one naming the relationship and one naming the comparison. Aim for 12 words or fewer, spell out abbreviations, and retain the variables readers would search for.",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 6. Write the title, abstract, and key messages"
+    ]
+  },
+  {
+    "objectID": "06-title-abstract.html#abstract",
+    "href": "06-title-abstract.html#abstract",
+    "title": "Week 6. Write the title, abstract, and key messages",
+    "section": "Abstract",
+    "text": "Abstract\nDraft these five elements in order, then join them in the format required by the journal.\n\n\n\n\n\n\n\nElement\nFill in from your manuscript\n\n\n\n\nRationale\n[Agronomic problem and reason for the study.]\n\n\nObjective\nWe evaluated [specific objective].\n\n\nMethods\nAcross [sites or years], we compared [treatments] using [essential design or measurement].\n\n\nResults\n[Main quantitative finding, comparison, and units.]\n\n\nConclusion\nUnder [conditions], these findings indicate [supported implication].\n\n\n\nRead the abstract on its own. Remove references and details that do not help readers understand the question or its answer. Verify the numbers against the Results.",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 6. Write the title, abstract, and key messages"
+    ]
+  },
+  {
+    "objectID": "06-title-abstract.html#core-ideas",
+    "href": "06-title-abstract.html#core-ideas",
+    "title": "Week 6. Write the title, abstract, and key messages",
+    "section": "Core ideas",
+    "text": "Core ideas\nWrite these last. Each bullet should communicate one finding and its implication. The lab template uses a limit of 115 characters per core idea. Follow the journal’s instructions when its requirements differ.",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 6. Write the title, abstract, and key messages"
+    ]
+  },
+  {
+    "objectID": "06-title-abstract.html#write-in-your-manuscript",
+    "href": "06-title-abstract.html#write-in-your-manuscript",
+    "title": "Week 6. Write the title, abstract, and key messages",
+    "section": "Write in your manuscript",
+    "text": "Write in your manuscript\nUse these prompts from Gustavo Roa’s Research Paper Template (2026). Replace the brackets with details from your study and adapt the wording to your journal.\n\nTitle patterns\n\n[Main finding or relationship] in [system/context] under [key condition]\n“[Predictor] explains [response] across [system]”\n“[Factor] controls [process] under [conditions]”\n\n\n\nAbstract in five sentences\n\n[Context/problem].\nThis study evaluated [objective/hypothesis].\nWe conducted [brief methods: design, sites, variables].\nResults showed [key quantitative findings].\nThese findings indicate [interpretation and implication].\n\n\n\nCore ideas\n\nEach bullet = one finding + implication\nEach core idea ≤ 115 characters",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 6. Write the title, abstract, and key messages"
+    ]
+  },
+  {
+    "objectID": "06-title-abstract.html#assignment",
+    "href": "06-title-abstract.html#assignment",
+    "title": "Week 6. Write the title, abstract, and key messages",
+    "section": "Assignment",
+    "text": "Assignment\nFinish the title, abstract, and core ideas in Word. Assemble the full manuscript in journal order with references, figures, tables, and captions. Send the complete draft to your assigned lab reviewer at the end of Week 6 so they have Week 7 to read it.\nCourse material adapted from Gustavo Roa’s Research Paper Template (2026).",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 6. Write the title, abstract, and key messages"
+    ]
+  },
+  {
+    "objectID": "08-revision.html",
+    "href": "08-revision.html",
+    "title": "Week 8. Revise and prepare the submission",
+    "section": "",
+    "text": "Start with the Week 7 revision plan. Resolve questions about design, evidence, and interpretation before editing individual sentences. If a revision changes an estimate, update every place it appears, including the abstract, captions, and core ideas.",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 8. Revise and prepare the submission"
+    ]
+  },
+  {
+    "objectID": "08-revision.html#revise-in-three-passes",
+    "href": "08-revision.html#revise-in-three-passes",
+    "title": "Week 8. Revise and prepare the submission",
+    "section": "Revise in three passes",
+    "text": "Revise in three passes\n\nArgument and evidence. Read the objective and conclusion together. Trace the answer through the Results and check that the Methods explain how the estimate was obtained.\nParagraphs and sentences. Give each paragraph one purpose and state its main point early. Replace vague phrases such as “had an effect on” with a precise verb and a supported estimate. Check that each sentence leads naturally to the next.\nSubmission details. Use the target journal’s author instructions to complete the checks below.",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 8. Revise and prepare the submission"
+    ]
+  },
+  {
+    "objectID": "08-revision.html#submission-checklist",
+    "href": "08-revision.html#submission-checklist",
+    "title": "Week 8. Revise and prepare the submission",
+    "section": "Submission checklist",
+    "text": "Submission checklist\n\nConfirm that the title, abstract, and core ideas meet journal limits.\nCheck figure numbers, captions, axes, units, and table notes. Read each display on its own.\nVerify citations against their sources and format the bibliography in the journal’s style.\nState where readers can access the data and analysis code, or describe the actual access conditions. Include code instructions when available.\nCheck acknowledgments, funding details, and contributions with collaborators.\nPrepare any required supplementary files and cover letter. Obtain coauthor review before submission.",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 8. Revise and prepare the submission"
+    ]
+  },
+  {
+    "objectID": "08-revision.html#assignment",
+    "href": "08-revision.html#assignment",
+    "title": "Week 8. Revise and prepare the submission",
+    "section": "Assignment",
+    "text": "Assignment\nDeliver the revised Word manuscript, its figures and tables, and the completed checklist. Record how you addressed the major peer comments. List any remaining item, who will handle it, and when it should be completed.\nCourse material adapted from Gustavo Roa’s Research Paper Template (2026).",
+    "crumbs": [
+      "Home",
+      "Weekly lessons",
+      "Week 8. Revise and prepare the submission"
+    ]
+  }
+]

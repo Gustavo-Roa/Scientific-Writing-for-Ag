@@ -1,0 +1,49 @@
+---
+title: "Week 5. Write Conclusions and Introduction"
+---
+
+Start with the answer your data support. Then write the Introduction that a reader needs to understand why you asked the question. Keep the original study objective and any original hypothesis visible as you draft.
+
+## Write the Conclusions
+
+Use the lab template’s three prompts. Keep the recommendation only when your design and findings support it.
+
+> Under [conditions], [main finding that answers the objective]. This finding matters for [decision or scientific question] because [implication]. Where applicable, [recommendation and its scope].
+
+## Build the Introduction in four paragraphs
+
+| Paragraph | Question to answer | Prompt |
+|---|---|---|
+| 1. Context | What agronomic problem matters, and to whom? | Introduce [problem] and its consequence for [yield, economics, or environment]. |
+| 2. Current knowledge | What do studies collectively show? | Summarize [established pattern] and identify [conditions where findings differ]. Cite the studies supporting the synthesis. |
+| 3. Gap | Which uncertainty does this study address? | Explain what remains unclear about [relationship or comparison] and why resolving it matters. |
+| 4. Objective | What did you set out to determine? | This study aimed to [objective]. If applicable, we hypothesized [original expectation and reasoning]. |
+
+For a soil test calibration paper, a useful gap might concern whether a relationship developed in one soil group holds in another. Use that gap only if prior work establishes the uncertainty and your study includes the comparison.
+
+## Write in your manuscript
+
+Use these prompts from Gustavo Roa’s *Research Paper Template* (2026). Replace the brackets with details from your study and adapt the wording to your journal.
+
+### Conclusions
+
+> [Main finding]  
+> [Key implication]  
+> [Optional recommendation]  
+
+### Introduction, one paragraph per step
+
+> [Big picture problem in agronomy/soil science].  
+> [Why it matters].  
+> [Summary of key literature].  
+> [Current understanding].  
+> [What is unknown, inconsistent, or unclear].  
+> [Why that gap matters].  
+> This study aimed to [objective].  
+> We hypothesized that [testable hypothesis].  
+
+## Assignment
+
+Write both sections in Word. Read the last paragraph of the Introduction beside the Conclusions. Mark the sentence that answers each objective. Revisit any conclusion that extends beyond the sites, treatments, or measurements in your study.
+
+*Course material adapted from Gustavo Roa’s Research Paper Template (2026).*

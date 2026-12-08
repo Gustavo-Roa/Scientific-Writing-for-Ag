@@ -1,0 +1,26 @@
+---
+title: "Week 1. Plan the study and paper"
+---
+
+Choose one agronomic question you can answer with data available for this course. Bring the study protocol, field or lab notes, and a list of measurements. By the end of this week, another lab member should be able to tell what you studied, which comparison answers your question, and who would use the answer.
+
+[Download the Word manuscript template](materials/Paper_templete_GR.docx) and save a working copy for your paper.
+
+## Make a one-page paper plan
+
+| Prompt | Complete for your study |
+|---|---|
+| Problem | What decision or scientific question motivated the work? |
+| Objective | We evaluated [response] across [treatments or conditions] in [system]. |
+| Hypothesis, if specified before analysis | We expected [direction or pattern] because [reason]. |
+| Design | Identify the experimental unit, treatments, replication, sites, and years. |
+| Evidence | Which measurement and comparison answer each objective? |
+| Audience | Who needs this result? Which journal reaches those readers? |
+
+For example, an objective such as “evaluate phosphorus management” leaves several choices open. “Compare soybean grain yield under direct and residual phosphorus applications” identifies the crop, response, and comparison. Add the sites or conditions if they define the scope of your question.
+
+## Assignment
+
+Complete the plan in Word. Choose a target journal, save its author instructions, and note whether it uses separate or combined Results and Discussion. Create a Zotero collection for the paper and add a methods reference and a paper addressing a similar question. Bring your plan, dataset, and available analysis code to Week 2.
+
+*Course material adapted from Gustavo Roa’s Research Paper Template (2026).*

@@ -1,0 +1,25 @@
+---
+title: "Week 7. Peer review"
+---
+
+This week is reserved for reading a lab mate’s complete draft. First read the title, objective, figures, and conclusions. Write down what you think the paper asks and what it finds. Then read the full manuscript and check whether your understanding changes.
+
+## Review the manuscript
+
+| Look at | Ask |
+|---|---|
+| Argument | Does the Introduction establish the gap? Which sentence states the objective? |
+| Methods | Can you identify the experimental unit, replication, measurements, and analysis? |
+| Evidence | Can you trace each main claim to an estimate, figure, or table? Are the units and comparisons clear? |
+| Interpretation | Do the authors distinguish observations from possible explanations? Where should they narrow a recommendation? |
+| Structure and style | Does each paragraph develop one idea? Is there a sentence or figure that makes the argument especially clear? |
+
+## Write feedback the author can act on
+
+Identify a location, describe what you understood, and suggest a specific change. For example, “In Methods, paragraph 2, I can identify four soil cores per plot, but I cannot tell how many plots received each treatment. Please report the number of replicate plots.”
+
+## Assignment
+
+Return the Word draft with comments and a short review naming the paper’s main strength and the two or three revisions that matter most. Discuss the review with the author. For your own paper, turn the feedback you receive into a revision plan with a location, action, and priority for each major comment.
+
+*Course material adapted from Gustavo Roa’s Research Paper Template (2026).*

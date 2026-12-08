@@ -1,0 +1,50 @@
+---
+title: "Week 3. Write Materials and Methods"
+---
+
+Use the protocol, field notes, and final analysis code to describe what you actually did. Organize the section so another researcher can follow a sample from the field plot to the reported estimate.
+
+## Draft the five parts
+
+| Part | Details to recover | Sentence starter for your manuscript |
+|---|---|---|
+| Site description | Location, years, soil series or classification, relevant rainfall and temperature | The trial was conducted at [sites] during [years] on [soils]. |
+| Experimental design | Design, experimental unit, treatment definitions, replication, and site or year structure | At each site, [treatments] were assigned to [units] using [design] with [number] replicates. |
+| Soil and plant measurements | Sampling depth and timing, collection procedure, analytical method, units, and method citation | Soil was sampled to [depth] at [time]. We measured [property] using [method] and expressed it in [units]. |
+| Derived variables | Formula, component measurements, and reference group | We calculated [variable] as [formula], using [definition] as the reference. |
+| Statistical analysis | Software and version, response, fixed and random effects where applicable, fitting function and package, estimation and comparison methods | We analyzed [response] using [model] fitted with [function and package]. The model included [terms] to account for [design features]. |
+
+## Check the statistical paragraph against your code
+
+If you compared treatment means, name the comparison and describe how you estimated uncertainty. If you fitted a nonlinear response, identify its form, the fitting procedure, and how you obtained the reported optimum or threshold. Include the significance criterion if you used one.
+
+## Write in your manuscript
+
+Use these prompts from Gustavo Roa’s *Research Paper Template* (2026). Replace the brackets with details from your study and adapt the wording to your journal.
+
+### Site, design, and measurements
+
+> Location: [region, coordinates if needed]  
+> Soil: [series, classification]  
+> Climate: [key variables]  
+> Design: [RCBD, split-plot, etc.]  
+> Factors: [list treatments]  
+> Replications: [n]  
+> Years/sites: [describe structure]  
+> Variables measured: [e.g., yield, STP]  
+> Methods: [brief, cite standard methods]  
+> Units: SI units  
+
+### Statistical analysis
+
+> Software: [Software name and version]  
+> Model: [Model type, e.g., linear mixed-effects model]; response = [variable]; fixed effects = [list]; random effects = [list]  
+> Fitting: Model fitted using [function] from the [package] package with [estimation method, e.g., REML]  
+> Nonlinear models: [Model name, e.g., linear plateau (LP)] fitted using [function, e.g., nls] with [self-starting function, e.g., SSlinp] from the [package]  
+> Inference: Significance at α = [0.05]; means estimated using [emmeans or equivalent]; comparisons performed using [method]  
+
+## Assignment
+
+Write the Methods section in Word using the applicable rows. Select one estimate from Week 2 and trace it back through the draft. Can a reader identify the plot or sample, the measurement, its units, and the analysis that produced that estimate? Fill in any missing step.
+
+*Course material adapted from Gustavo Roa’s Research Paper Template (2026).*
